@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones</title>
+</head>
+<body>
+    <script>
+        let ent1 = prompt("Introduce el primer número: ");
+        let ent2 = prompt("Introduce el segundo número: ");
+
+        let num1 = Number(ent1.trim());
+        let num2 = Number(ent2.trim());
+
+        if (isNaN(num1) || isNaN(num2))
+        {
+            alert("Debes introducir 2 números válidos.");          
+        }
+        else
+        {
+            let suma = (num1 + num2);
+            let resta = (num1 - num2);
+            let multiplica = (num1 * num2);
+            let divide = (num1 / num2);
+            
+            alert("La suma es: " + suma);
+            alert("La resta es: " + resta);
+            alert("La multiplicación es: " + multiplica);
+            alert("La división es: " + divide);
+        }
+    </script>
+</body>
+</html>
